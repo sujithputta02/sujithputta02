@@ -41,7 +41,7 @@
   </g>
 
   <!-- Objective Description -->
-  <text x="18" y="78" class="repo-desc">> OBJ: Autonomous Multi-Gateway Payment Resilience &amp; Self-Healing Fin...</text>
+  <text x="18" y="78" class="repo-desc">> OBJ: Autonomous payment-gateway resilience: LLM agents propose reco...</text>
 
   <!-- Launch Stage Interactive CTA -->
   <g transform="translate(18, 96)">

@@ -118,7 +118,7 @@
     </g>
 
     <!-- Quest Objective -->
-    <text x="52" y="48" class="text-desc">> OBJ: Autonomous Multi-Gateway Payment Resilience &amp; Self-Healing Financial Infrastruc...</text>
+    <text x="52" y="48" class="text-desc">> OBJ: Autonomous payment-gateway resilience: LLM agents propose recovery, a determini...</text>
   </g>
   <!-- QUEST 2: DineInGo -->
   <g transform="translate(0, 129)">
