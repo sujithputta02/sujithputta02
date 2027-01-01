@@ -109,7 +109,7 @@
     <text x="475" y="24" class="text-meta-label">DIFF:<tspan fill="#e52521"> BOSS STAGE</tspan></text>
 
     <!-- Stars & Forks Stats -->
-    <text x="635" y="24" font-family="'Press Start 2P', monospace" font-size="7.5" fill="#000000">⭐2 🍴1</text>
+    <text x="635" y="24" font-family="'Press Start 2P', monospace" font-size="7.5" fill="#000000">⭐2 🍴2</text>
 
     <!-- Reward Points Badge -->
     <g transform="translate(715, 11)">
