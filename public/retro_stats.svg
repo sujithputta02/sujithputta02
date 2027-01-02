@@ -115,7 +115,7 @@
       <rect x="5" y="8" width="6" height="3" fill="#fce4a0"/>
     </g>
     <text x="50" y="58" class="text-label">COMMITS STOMPED:</text>
-    <text x="245" y="58" class="text-val" id="val-commits">1292</text>
+    <text x="245" y="58" class="text-val" id="val-commits">1294</text>
 
     <!-- Coins -->
     <g transform="translate(24, 90)" class="powerup-icon">
@@ -139,7 +139,7 @@
       <circle cx="8" cy="11" r="4" fill="#ffcca0" stroke="#000" stroke-width="1"/>
     </g>
     <text x="50" y="178" class="text-label">PARTY ALLIES (NPC):</text>
-    <text x="245" y="178" class="text-val" id="val-followers">16</text>
+    <text x="245" y="178" class="text-val" id="val-followers">15</text>
 
     <!-- Rank Status -->
     <text x="50" y="210" class="text-label">ADVENTURER RANK:</text>
